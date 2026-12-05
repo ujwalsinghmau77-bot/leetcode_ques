@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0239-sliding-window-maximum) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0496-next-greater-element-i](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0503-next-greater-element-ii) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0239-sliding-window-maximum) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0506-relative-ranks](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/1046-last-stone-weight) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0215-kth-largest-element-in-an-array) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0506-relative-ranks](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0506-relative-ranks) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Merge Sort
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0498-diagonal-traverse](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0498-diagonal-traverse) |
 ## Simulation
 |  |
@@ -312,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0033-search-in-rotated-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0222-count-complete-tree-nodes) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ujwalsinghmau77-bot/leetcode_ques/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Binary Search Tree
 |  |
 | ------- |
